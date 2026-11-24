@@ -75,10 +75,15 @@ Tras integrar la configuración en `main` (commit `79877a1c`) **sin modificar ni
 | **Duplications (Duplicación)** | — | **0,0 %** | Sin bloques duplicados |
 | **Total de incidencias abiertas** | **7** | — | **Esfuerzo técnico estimado: 1 h 10 min** |
 
-<img width="1607" height="905" alt="linea-base" src="https://github.com/user-attachments/assets/3aa820b7-6e9d-4c99-b680-78fa49d8364d" />
+
+![Línea base - Summary Overall Code](https://github.com/user-attachments/assets/3aa820b7-6e9d-4c99-b680-78fa49d8364d)
+
+*Figura 1: Estado inicial del proyecto en SonarQube Cloud (Overall Code) antes de aplicar correcciones.*
 
 
-> **[Insertar aquí Captura 2: Vista `Issues` inicial con las 7 incidencias abiertas]**
+![Línea base - Listado de Issues](https://github.com/user-attachments/assets/11dbf7d7-c08b-4c53-8708-3e357439ae6c)
+
+*Figura 2: Listado inicial de las 7 incidencias abiertas detectadas en la línea base.*
 
 ---
 
@@ -170,6 +175,17 @@ Tras fusionar la séptima Pull Request en `main` (commit `b7b77214`), se ejecut�
 
 En la pestaña **Activity** de SonarQube Cloud se observa de forma continua la curva descendente desde las **7 incidencias iniciales** hasta alcanzar **0 incidencias**, reflejando cada una de las 7 integraciones realizadas en `main`.
 
-> **[Insertar aquí Captura 3: Pestaña `Actions` de GitHub con los 15 workflows en verde]**
-> **[Insertar aquí Captura 4: Vista final `Summary -> Overall Code` con calificaciones A / A / A y 0 incidencias]**
-> **[Insertar aquí Captura 5: Gráfica de evolución en la pestaña `Activity` de SonarQube Cloud]**
+
+![Ejecuciones en GitHub Actions](https://github.com/user-attachments/assets/744e0656-5ad0-4180-b810-3595ba86f73c)
+
+*Figura 3: Historial completo de las 15 ejecuciones en verde del workflow SonarCloud en GitHub Actions.*
+
+
+![Estado final - Summary Overall Code](https://github.com/user-attachments/assets/5e71a60d-dc1a-4de7-ad84-b4442747e291)
+
+*Figura 4: Estado final en SonarQube Cloud (Overall Code) con 0 incidencias abiertas y calificaciones A / A / A.*
+
+
+![Evolución en Activity](https://github.com/user-attachments/assets/b45f298c-5a94-4090-af8e-275e3c144fb8)
+
+*Figura 5: Evolución temporal en la pestaña Activity mostrando la reducción progresiva de 7 a 0 incidencias.

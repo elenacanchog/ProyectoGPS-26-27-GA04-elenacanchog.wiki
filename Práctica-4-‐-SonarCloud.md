@@ -75,7 +75,9 @@ Tras integrar la configuración en `main` (commit `79877a1c`) **sin modificar ni
 | **Duplications (Duplicación)** | — | **0,0 %** | Sin bloques duplicados |
 | **Total de incidencias abiertas** | **7** | — | **Esfuerzo técnico estimado: 1 h 10 min** |
 
-> **[Insertar aquí Captura 1: Vista `Summary -> Overall Code` inicial de SonarQube Cloud]**
+<img width="1607" height="905" alt="linea-base" src="https://github.com/user-attachments/assets/3aa820b7-6e9d-4c99-b680-78fa49d8364d" />
+
+
 > **[Insertar aquí Captura 2: Vista `Issues` inicial con las 7 incidencias abiertas]**
 
 ---

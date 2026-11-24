@@ -188,4 +188,4 @@ En la pestaña **Activity** de SonarQube Cloud se observa de forma continua la c
 
 ![Evolución en Activity](https://github.com/user-attachments/assets/b45f298c-5a94-4090-af8e-275e3c144fb8)
 
-*Figura 5: Evolución temporal en la pestaña Activity mostrando la reducción progresiva de 7 a 0 incidencias.
+*Figura 5: Evolución temporal en la pestaña Activity mostrando la reducción progresiva de 7 a 0 incidencias.*
